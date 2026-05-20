@@ -1,0 +1,570 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="#cccccc"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:orientation="vertical">
+
+        <!-- Linha Azul -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:padding="15dp"
+            android:layout_marginBottom="7dp"
+            android:orientation="horizontal">
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/xbacon"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/xsalada"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/superxtudo"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:layout_marginRight="7dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/batatafrita"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+        </LinearLayout> <!-- Linha Azul -->
+
+        <!-- Linha Azul -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:padding="15dp"
+            android:layout_marginBottom="7dp"
+            android:orientation="horizontal">
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/xbacon"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/xsalada"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/superxtudo"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:layout_marginRight="7dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/batatafrita"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+        </LinearLayout> <!-- Linha Azul -->
+
+        <!-- Linha Azul -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:padding="15dp"
+            android:layout_marginBottom="7dp"
+            android:orientation="horizontal">
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/xbacon"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/xsalada"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/superxtudo"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:layout_marginRight="7dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/batatafrita"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+        </LinearLayout> <!-- Linha Azul -->
+
+        <!-- Linha Azul -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:padding="15dp"
+            android:layout_marginBottom="7dp"
+            android:orientation="horizontal">
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/xbacon"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/xsalada"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/superxtudo"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:layout_marginRight="7dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/batatafrita"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+        </LinearLayout> <!-- Linha Azul -->
+
+        <!-- Linha Azul -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:padding="15dp"
+            android:layout_marginBottom="7dp"
+            android:orientation="horizontal">
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/xbacon"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/xsalada"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginRight="7dp"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/superxtudo"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+            <!--Lanche Verde -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingHorizontal="5dp"
+                android:layout_marginRight="7dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:text="X Tudo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/batatafrita"/>
+
+                <TextView
+                    android:text="R$ 35,50"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout><!-- Lanche Verde -->
+
+        </LinearLayout> <!-- Linha Azul -->
+
+    </LinearLayout><!-- Pai Vermelho  -->
+</ScrollView>
+
+
